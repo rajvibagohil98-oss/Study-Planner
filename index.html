@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌸 My Study Planner</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<button id="themeBtn">🌙</button>
+
+<div class="container">
+
+<h1>🌸 My Study Planner</h1>
+
+<p class="subtitle">
+Stay Focused Every Day 💖
+</p>
+
+<div class="progressBox">
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<p id="progressText">0% Completed</p>
+
+</div>
+
+<div class="top">
+
+<input
+type="text"
+id="taskInput"
+placeholder="✍️ Enter your task...">
+
+<select id="priority">
+
+<option value="High">
+🔴 High
+</option>
+
+<option value="Medium">
+🟡 Medium
+</option>
+
+<option value="Low">
+🟢 Low
+</option>
+
+</select>
+
+<button id="addBtn">
+➕
+</button>
+
+</div>
+
+<input
+type="text"
+id="searchInput"
+placeholder="🔍 Search Task...">
+
+<div class="counter">
+
+<div>
+<h3 id="total">
+0
+</h3>
+
+<span>Total</span>
+
+</div>
+
+<div>
+<h3 id="completed">
+0
+</h3>
+
+<span>Completed</span>
+
+</div>
+
+<div>
+<h3 id="pending">
+0
+</h3>
+
+<span>Pending</span>
+
+</div>
+
+</div>
+
+<ul id="taskList">
+
+</ul>
+
+<div id="empty">
+
+🌸 No Tasks Added 🌸
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
